@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "seed": 42,
+  "thinking_budget": 0,
+  "confidence_threshold": 0.65,
+  "classification_max_attempts": 2,
+  "reply_max_attempts": 2,
+  "min_interval_seconds": 6.5,
+  "api_max_retries": 3,
+  "request_timeout_seconds": 60,
+  "output_dir": "outputs",
+  "mock_fault_injection": {
+    "noisy_output": ["T3"],
+    "invalid_label_then_fix": ["T6"],
+    "always_unparsable": ["T5"]
+  }
+}
